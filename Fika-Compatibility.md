@@ -1,3 +1,5 @@
+HomeComforts must be installed on ALL clients, including Dedicated Clients.
+
 **Safehouse Marker Radio:**
 * The amount of Safehouse Marker Radio's that can be enabled in a raid is ENTIRELY local.
     * Each player will individually need to enable their desired Safehouse Marker Radio.
